@@ -1,0 +1,1 @@
+//Fetch centralizado para JSONPlaceholder
